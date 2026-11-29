@@ -54,7 +54,9 @@
 
 @keyframes ldbob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
 .ld-bob { animation: ldbob 1s ease-in-out infinite; }
-@media (prefers-reduced-motion: reduce) { .ld-bob { animation: none; } }
+.ld-bar { animation: ldbar 1.1s ease-in-out infinite; }
+@keyframes ldbar { 0% { transform: translateX(-100%); } 100% { transform: translateX(200%); } }
+@media (prefers-reduced-motion: reduce) { .ld-bob, .ld-bar { animation: none; } }
 
 
 /* Justified body text (last line stays left) */
