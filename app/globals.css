@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { @apply bg-ivory text-charcoal font-body antialiased; }
+  h1, h2, h3, h4 { @apply font-head tracking-tight; }
+  :focus-visible { outline: 2px solid #C9982F; outline-offset: 3px; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto max-w-site px-5 sm:px-8 lg:px-12; }
+  .label { @apply font-label text-[11px] uppercase tracking-[0.28em]; }
+  .btn { @apply inline-flex items-center gap-3 px-6 py-3.5 font-label text-xs uppercase tracking-[0.18em] transition-colors duration-200; }
+  .btn-primary { @apply btn bg-orange text-charcoal font-medium hover:bg-carbon hover:text-white; }
+  .btn-dark { @apply btn bg-charcoal text-ivory hover:bg-orange; }
+  .btn-line { @apply btn border border-current hover:bg-charcoal hover:text-ivory hover:border-charcoal; }
+  .btn-line-light { @apply btn border border-ivory/40 text-ivory hover:bg-ivory hover:text-carbon; }
+  .link-arrow { @apply inline-flex items-center gap-2 font-label text-xs uppercase tracking-[0.18em] text-charcoal hover:text-orange transition-colors; }
+  .grid-lines {
+    background-image: linear-gradient(to right, rgba(32,35,38,.06) 1px, transparent 1px);
+    background-size: calc(100% / 6) 100%;
+  }
+  .grid-lines-dark {
+    background-image: linear-gradient(to right, rgba(247,244,239,.05) 1px, transparent 1px);
+    background-size: calc(100% / 6) 100%;
+  }
+}
+
+/* ---- Photo placeholders: material-inspired textures shown until real photos are added ---- */
+.tx-cement { background: radial-gradient(circle at 30% 20%, #d9d6d0, #a9a6a1 70%), #b8b5b0;
+  background-image: radial-gradient(rgba(0,0,0,.08) 1px, transparent 1px), radial-gradient(circle at 30% 20%, #dcd9d3, #9e9b96); background-size: 4px 4px, 100% 100%; }
+.tx-brick { background-color: #8c3b22;
+  background-image: linear-gradient(#d9c8b4 3px, transparent 3px), linear-gradient(90deg, #d9c8b4 3px, transparent 3px), linear-gradient(135deg, #a5482a, #6e2c18);
+  background-size: 100% 34px, 96px 68px, 100% 100%; }
+.tx-steel { background-color: #3a3f44;
+  background-image: repeating-linear-gradient(100deg, rgba(255,255,255,.12) 0 2px, transparent 2px 14px), repeating-linear-gradient(0deg, #2b2f33 0 22px, #50565c 22px 26px, #2b2f33 26px 48px); }
+.tx-stone { background-color: #7b7873;
+  background-image: radial-gradient(ellipse 14px 10px at 20% 30%, #a19d96 60%, transparent 62%), radial-gradient(ellipse 18px 12px at 70% 60%, #5f5c58 60%, transparent 62%), radial-gradient(ellipse 12px 9px at 45% 80%, #b3afa8 60%, transparent 62%), radial-gradient(ellipse 10px 8px at 85% 15%, #8e8a84 60%, transparent 62%);
+  background-size: 46px 40px, 52px 44px, 38px 36px, 30px 34px; }
+.tx-pipe { background-color: #dcdad5;
+  background-image: radial-gradient(circle at 50% 50%, #0B2F66 0 18px, #eceae6 19px 30px, #b9b7b2 31px 33px, transparent 34px); background-size: 72px 72px; }
+.tx-arch-res { background: linear-gradient(180deg, #e9e3d8 0 55%, #c9c0b2 55% 100%); }
+.tx-arch-com { background: repeating-linear-gradient(90deg, #2e3237 0 38px, #3d4248 38px 40px), #2e3237; }
+.tx-arch-ind { background: linear-gradient(160deg, #5a5d60, #2a2d30); }
+.tx-arch-inf { background: linear-gradient(180deg, #b9c0c4 0 60%, #4a4d50 60% 63%, #6d6f70 63%); }
+.tx-warehouse { background: linear-gradient(180deg, #3a3d40 0 30%, #a39c90 30% 100%); }
+
+@keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+.float-slow { animation: floaty 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .float-slow { animation: none; } }
+
+@keyframes ldbob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+.ld-bob { animation: ldbob 1s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ld-bob { animation: none; } }
+
+
+/* Justified body text (last line stays left) */
+main article p, main li p, main section p.text-lg, main section p.text-\[17px\] { text-align: justify; hyphens: auto; }
