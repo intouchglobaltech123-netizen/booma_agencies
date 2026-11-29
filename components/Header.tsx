@@ -53,10 +53,10 @@ export default function Header() {
                     <ul className="grid grid-cols-5 gap-3 rounded-2xl bg-white p-5 shadow-[0_30px_60px_-30px_rgba(7,30,68,.45)]">
                       {products.map((p) => (
                         <li key={p.slug}>
-                          <Link href={`/products/${p.slug}/`} className="group block" onBlur={() => setDrop(false)}>
+                          <a href={`/products/#${p.slug}`} className="group block" onBlur={() => setDrop(false)}>
                             <Photo src={`/images/${p.slug}-thumb.webp`} alt={p.name} texture={p.texture} className="aspect-square rounded-lg" />
                             <span className="mt-2 block font-head text-sm font-semibold text-charcoal group-hover:text-orange">{p.name}</span>
-                          </Link>
+                          </a>
                         </li>
                       ))}
                     </ul>

@@ -111,10 +111,10 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
         <ul className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
           {others.map((o) => (
             <li key={o.slug}>
-              <Link href={`/products/${o.slug}/`} className="group block">
+              <a href={`/products/#${o.slug}`} className="group block">
                 <Photo src={`/images/${o.slug}.webp`} alt={o.name} texture={o.texture} className="aspect-[4/3]" />
                 <p className="mt-3 font-head font-semibold group-hover:text-orange"><span className="font-label text-xs text-orange">{o.no}</span> {o.name}</p>
-              </Link>
+              </a>
             </li>
           ))}
         </ul>

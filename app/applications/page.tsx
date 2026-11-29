@@ -30,9 +30,9 @@ export default function Applications() {
                   const p = productBySlug(s)!;
                   return (
                     <li key={s}>
-                      <Link href={`/products/${s}/`} className="inline-block border border-charcoal/20 px-4 py-2 text-sm transition-colors hover:border-orange hover:text-orange">
+                      <a href={`/products/#${s}`} className="inline-block border border-charcoal/20 px-4 py-2 text-sm transition-colors hover:border-orange hover:text-orange">
                         {p.name}
-                      </Link>
+                      </a>
                     </li>
                   );
                 })}

@@ -61,3 +61,8 @@
 
 /* Justified body text (last line stays left) */
 main article p, main li p, main section p.text-lg, main section p.text-\[17px\] { text-align: justify; hyphens: auto; }
+
+/* Product opened from another page: highlight its card */
+section:target > .wrap { animation: pthl 2.6s ease-out 1; }
+@keyframes pthl { 0%,35% { box-shadow: 0 0 0 3px #C9982F, 0 0 60px -6px rgba(201,152,47,.75); border-radius: 26px; } 100% { box-shadow: 0 0 0 0 transparent; } }
+@media (min-width: 640px) { section:target { background: linear-gradient(180deg, rgba(201,152,47,.10), transparent 60%); } }

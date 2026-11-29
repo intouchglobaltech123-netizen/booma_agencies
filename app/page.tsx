@@ -102,13 +102,13 @@ export default function Home() {
           <ul className="grid gap-2.5">
             {products.map((p) => (
               <li key={p.slug}>
-                <Link href={`/products/${p.slug}/`} className="group grid grid-cols-[auto_1fr_auto] items-center gap-4 rounded-[20px] border border-charcoal/10 bg-white py-3.5 pl-6 pr-3.5 transition hover:translate-x-1 hover:border-orange/60 hover:shadow-[0_24px_40px_-30px_rgba(7,30,68,.4)] sm:grid-cols-[60px_1fr_auto] lg:grid-cols-[60px_1fr_1.6fr_150px_auto]">
+                <a href={`/products/#${p.slug}`} className="group grid grid-cols-[auto_1fr_auto] items-center gap-4 rounded-[20px] border border-charcoal/10 bg-white py-3.5 pl-6 pr-3.5 transition hover:translate-x-1 hover:border-orange/60 hover:shadow-[0_24px_40px_-30px_rgba(7,30,68,.4)] sm:grid-cols-[60px_1fr_auto] lg:grid-cols-[60px_1fr_1.6fr_150px_auto]">
                   <span className="font-label text-lg text-orange">{p.no}</span>
                   <span className="font-head text-2xl font-extrabold group-hover:text-orange lg:text-[32px]">{p.name}</span>
                   <span className="hidden text-charcoal/65 lg:block">{p.line}</span>
                   <Photo src={`/images/${p.slug}-thumb.webp`} alt={p.name} texture={p.texture} className="hidden aspect-[16/10] overflow-hidden rounded-[14px] lg:block" />
                   <span aria-label="View product" className="grid h-[46px] w-[46px] flex-none place-items-center rounded-full border-[1.5px] border-charcoal/15 bg-white transition-colors group-hover:border-orange group-hover:bg-orange"><svg viewBox="0 0 24 24" className="h-[18px] w-[18px] fill-none stroke-charcoal stroke-2 transition-transform duration-300 [stroke-linecap:round] [stroke-linejoin:round] group-hover:rotate-45" aria-hidden><path d="M7 17L17 7M9 7h8v8" /></svg></span>
-                </Link>
+                </a>
               </li>
             ))}
           </ul>

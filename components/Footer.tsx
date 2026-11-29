@@ -27,7 +27,7 @@ export default function Footer() {
           <div className="hidden sm:block">
             <h2 className="label mb-3 text-orange">Products</h2>
             <ul className="space-y-1.5 text-sm text-white/80">
-              {products.map((p) => <li key={p.slug}><Link href={`/products/${p.slug}/`} className="hover:text-orange">{p.name}</Link></li>)}
+              {products.map((p) => <li key={p.slug}><a href={`/products/#${p.slug}`} className="hover:text-orange">{p.name}</a></li>)}
             </ul>
           </div>
           <address className="not-italic text-sm leading-relaxed text-white/80">

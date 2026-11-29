@@ -71,11 +71,11 @@ export default function About() {
         <ul className="mt-3.5 grid grid-cols-5 gap-1.5 md:gap-3">
           {products.map((p) => (
             <li key={p.slug}>
-              <Link href={`/products/${p.slug}/`} className="group relative block aspect-[3/4] overflow-hidden rounded-2xl">
+              <a href={`/products/#${p.slug}`} className="group relative block aspect-[3/4] overflow-hidden rounded-2xl">
                 <Photo src={`/images/${p.slug}-texture.webp`} alt={p.name} texture={p.texture} className="absolute inset-0 transition-transform duration-500 group-hover:scale-[1.08]" />
                 <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-carbon/85 to-transparent to-55%" />
                 <span className="absolute bottom-1.5 left-1.5 font-head text-[10.5px] font-bold text-white group-hover:text-orange sm:bottom-2.5 sm:left-3 sm:text-base">{p.name}</span>
-              </Link>
+              </a>
             </li>
           ))}
         </ul>
