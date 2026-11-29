@@ -45,14 +45,14 @@ export default function Home() {
         </div>
         <div aria-hidden className="absolute inset-0 max-md:bg-[linear-gradient(180deg,rgba(7,30,68,.96)_0%,rgba(7,30,68,.9)_42%,rgba(7,30,68,.55)_60%,rgba(7,30,68,.25)_74%,rgba(7,30,68,.92)_100%)] md:bg-[linear-gradient(90deg,rgba(7,30,68,.97)_0%,rgba(7,30,68,.9)_40%,rgba(7,30,68,.45)_70%,rgba(7,30,68,.15)),linear-gradient(0deg,rgba(7,30,68,.85),transparent_40%)]" />
         <div className="wrap relative z-10 w-full pb-6 pt-28 [text-shadow:0_2px_18px_rgba(7,30,68,.6)] md:pb-40 md:pt-32">
-          <p className="label flex items-center gap-3.5 !text-[13px] text-orange"><span aria-hidden className="h-[1.5px] w-10 bg-orange" />Cement · Bricks · Steel · Jallis · Pipes</p>
+          <p className="label flex items-center gap-3.5 whitespace-nowrap !text-[13px] text-orange max-sm:gap-2 max-sm:!text-[10.5px] max-sm:!tracking-[.12em]"><span aria-hidden className="h-[1.5px] w-10 flex-none bg-orange max-sm:w-5" />Cement · Bricks · Steel · Jallis · Pipes</p>
           <h1 className="my-[18px] max-w-[900px] text-[clamp(2.5rem,6vw,5.25rem)] font-extrabold leading-none tracking-[-.025em]">
             Everything you build with.<br /><span className="text-orange">Under one roof.</span>
           </h1>
-          <p className="mb-8 max-w-[520px] text-lg font-medium text-white">Skip the supplier hopping. Get every essential material from one place in Pallipalayam, with one clear quote.</p>
+          <p className="mb-8 max-w-[520px] text-lg font-medium text-white max-sm:mb-14">Skip the supplier hopping. Get every essential material from one place in Pallipalayam, with one clear quote.</p>
           <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3">
-            <Link href="/contact/" className="btn-primary justify-center rounded-full px-3 py-3.5 sm:px-7 sm:py-4">Contact us <Arrow /></Link>
-            <Link href="/products/" className="btn-line-light justify-center rounded-full px-3 py-3.5 sm:px-7 sm:py-4">Explore materials</Link>
+            <Link href="/contact/" className="btn-primary justify-center whitespace-nowrap rounded-full px-3 py-3.5 max-sm:text-[14px] sm:px-7 sm:py-4">Contact us <Arrow /></Link>
+            <Link href="/products/" className="btn-line-light justify-center whitespace-nowrap rounded-full px-2 py-3.5 max-sm:text-[14px] sm:px-7 sm:py-4">Explore materials</Link>
           </div>
         </div>
         {/* Build stages, inside the hero */}
