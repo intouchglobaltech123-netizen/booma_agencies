@@ -40,8 +40,8 @@ export default function Contact() {
                 </span>
               </>
             );
-            const cls = 'flex items-center gap-3.5 rounded-2xl border border-white/10 bg-white/5 px-4 py-3.5 transition-colors hover:border-orange/50 hover:bg-white/10 max-[700px]:flex-col max-[700px]:gap-1 max-[700px]:px-1 max-[700px]:py-2 max-[700px]:text-center';
-            return <li key={r.t}>{r.href ? <a href={r.href} target={r.href.startsWith('http') ? '_blank' : undefined} rel="noopener" className={cls}>{inner}</a> : <div className={cls}>{inner}</div>}</li>;
+            const cls = 'flex items-center gap-3.5 rounded-2xl border border-white/10 bg-white/5 px-4 py-3.5 transition-colors hover:border-orange/50 hover:bg-white/10 max-[700px]:flex-col max-[700px]:gap-1 max-[700px]:px-1 max-[700px]:py-2 max-[700px]:text-center max-[700px]:h-full max-[700px]:justify-start';
+            return <li key={r.t} className="max-[700px]:flex max-[700px]:[&>*]:w-full">{r.href ? <a href={r.href} target={r.href.startsWith('http') ? '_blank' : undefined} rel="noopener" className={cls}>{inner}</a> : <div className={cls}>{inner}</div>}</li>;
           })}
         </ul>
         <p className="mt-auto pt-7 text-sm text-white/50 max-[700px]:hidden">Open {company.hours} · Namakkal (Dt), Tamil Nadu – 638006</p>

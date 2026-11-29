@@ -37,12 +37,11 @@ export default function Home() {
   return (
     <>
       {/* HERO: full-bleed photo */}
-      <section className="relative flex min-h-[max(100svh,165vw)] flex-col justify-between overflow-hidden bg-carbon text-white md:min-h-screen md:justify-center">
+      <section className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-carbon text-white md:min-h-screen md:justify-center">
         <Photo src="/images/hero-materials.webp" alt="Cement bags, red clay bricks, steel bars, crushed stone and pipes on concrete plinths" texture="tx-arch-ind" priority className="absolute inset-0 hidden scale-[1.02] md:block" />
         {/* Phone hero: portrait image, shown full width at the bottom with the sky behind the text */}
         <div className="absolute inset-0 bg-[#032e60] md:hidden">
-          <Photo src="/images/hero-mobile.webp" alt="Cement bags, red clay bricks, steel bars, crushed stone and pipes on concrete plinths" texture="tx-arch-ind" priority className="absolute inset-x-0 bottom-0 aspect-[3/4]" />
-          <span aria-hidden className="absolute inset-x-0 top-0 h-[calc(100%-112vw)] bg-[linear-gradient(180deg,#032e60_calc(100%-21vw),transparent)]" />
+          <Photo src="/images/hero-mobile.webp" alt="Cement bags, red clay bricks, steel bars, crushed stone and pipes on concrete plinths" texture="tx-arch-ind" priority className="absolute inset-0 [&_img]:object-[center_70%]" />
         </div>
         <div aria-hidden className="absolute inset-0 max-md:bg-[linear-gradient(180deg,rgba(7,30,68,.9)_0%,rgba(7,30,68,.6)_38%,transparent_52%,transparent_82%,rgba(7,30,68,.9)_100%)] md:bg-[linear-gradient(90deg,rgba(7,30,68,.96)_0%,rgba(7,30,68,.78)_38%,rgba(7,30,68,.2)_72%,transparent),linear-gradient(0deg,rgba(7,30,68,.7),transparent_35%)]" />
         <div className="wrap relative z-10 w-full pb-6 pt-28 md:pb-40 md:pt-32">
@@ -103,7 +102,7 @@ export default function Home() {
           <ul className="grid gap-2.5">
             {products.map((p) => (
               <li key={p.slug}>
-                <Link href={`/products/${p.slug}/`} className="group grid items-center gap-4 rounded-[20px] border border-charcoal/10 bg-white py-3.5 pl-6 pr-3.5 transition hover:translate-x-1 hover:border-orange/60 hover:shadow-[0_24px_40px_-30px_rgba(7,30,68,.4)] sm:grid-cols-[60px_1fr_auto] lg:grid-cols-[60px_1fr_1.6fr_150px_auto]">
+                <Link href={`/products/${p.slug}/`} className="group grid grid-cols-[auto_1fr_auto] items-center gap-4 rounded-[20px] border border-charcoal/10 bg-white py-3.5 pl-6 pr-3.5 transition hover:translate-x-1 hover:border-orange/60 hover:shadow-[0_24px_40px_-30px_rgba(7,30,68,.4)] sm:grid-cols-[60px_1fr_auto] lg:grid-cols-[60px_1fr_1.6fr_150px_auto]">
                   <span className="font-label text-lg text-orange">{p.no}</span>
                   <span className="font-head text-2xl font-extrabold group-hover:text-orange lg:text-[32px]">{p.name}</span>
                   <span className="hidden text-charcoal/65 lg:block">{p.line}</span>

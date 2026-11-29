@@ -18,7 +18,7 @@ type Props = {
 export default function Photo({ src, alt, texture = 'tx-cement', className = '', priority, caption, style }: Props) {
   const [missing, setMissing] = useState(false);
   return (
-    <div className={`relative overflow-hidden ${texture} ${className}`} style={style}>
+    <div className={`${/(^|\s)(absolute|fixed|sticky)(\s|$)/.test(className) ? '' : 'relative '}overflow-hidden ${texture} ${className}`} style={style}>
       {!missing && (
         // eslint-disable-next-line @next/next/no-img-element
         <img

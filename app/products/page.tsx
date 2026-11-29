@@ -54,8 +54,8 @@ export default function Products() {
                 {p.applications.map((a) => <li key={a} className="rounded-full border border-white/30 bg-white/5 px-3.5 py-1.5 text-sm text-white transition-colors max-sm:inline-flex max-sm:items-center max-sm:gap-1.5 max-sm:border-white/15 max-sm:px-2.5 max-sm:text-xs max-sm:before:h-[5px] max-sm:before:w-[5px] max-sm:before:rounded-full max-sm:before:bg-orange max-sm:before:content-[''] hover:border-orange hover:bg-orange hover:text-carbon">{a}</li>)}
               </ul>
               <div className="mt-8 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3">
-                <Link href={`/contact/?product=${p.slug}#enquiry`} className="btn-primary justify-center max-sm:rounded-xl">Get a Quote →</Link>
-                <Link href={`/products/${p.slug}/`} className="btn-line-light justify-center max-sm:rounded-xl">View details</Link>
+                <Link href={`/contact/?product=${p.slug}#enquiry`} className="btn-primary justify-center whitespace-nowrap max-sm:rounded-xl max-sm:px-3 max-sm:text-[14px]">Get a Quote →</Link>
+                <Link href={`/products/${p.slug}/`} className="btn-line-light justify-center whitespace-nowrap max-sm:rounded-xl max-sm:px-3 max-sm:text-[14px]">View details</Link>
               </div>
             </div>
           </div>

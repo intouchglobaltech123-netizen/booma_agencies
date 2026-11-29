@@ -76,8 +76,8 @@ export default function PostPage({ params }: { params: { slug: string } }) {
         <p className="label mt-14 flex items-center gap-3.5 !text-[13px] text-orange"><span aria-hidden className="h-[1.5px] w-10 bg-orange" />More articles</p>
         <ul className="mt-5 grid grid-cols-2 gap-2.5 md:gap-5">
           {more.map((x) => (
-            <li key={x.slug}>
-              <Link href={`/blog/${x.slug}/`} className="group block rounded-[18px] border border-charcoal/10 bg-white p-1.5 md:rounded-[22px] md:p-2.5 transition hover:border-orange/50">
+            <li key={x.slug} className="flex">
+              <Link href={`/blog/${x.slug}/`} className="group block h-full w-full rounded-[18px] border border-charcoal/10 bg-white p-1.5 md:rounded-[22px] md:p-2.5 transition hover:border-orange/50">
                 <Photo src={`/images/blog-${x.slug}.webp`} alt={x.title} texture={x.texture} className="aspect-[16/10] rounded-[14px]" />
                 <h3 className="px-1.5 pb-1.5 pt-2.5 text-sm font-bold leading-snug group-hover:text-orange md:px-2 md:pb-2 md:pt-3 md:text-base">{x.title}</h3>
               </Link>

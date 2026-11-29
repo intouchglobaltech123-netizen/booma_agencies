@@ -83,9 +83,9 @@ export default function About() {
         <p className="label mt-16 text-orange">How we work</p>
         <ol className="mt-3.5 grid gap-3.5 md:grid-cols-3">
           {[['Tell us your requirement', 'Product, quantity and delivery location.'], ['We recommend the right material', 'Matched to your stage of work.'], ['Get a clear quote', 'Itemised, with no surprises.']].map(([t, d], i) => (
-            <li key={t} className="rounded-[20px] border border-charcoal/10 bg-white p-5 transition hover:-translate-y-[3px] hover:border-orange/60 hover:shadow-[0_24px_40px_-30px_rgba(7,30,68,.4)]">
-              <span className="font-label text-sm text-orange">0{i + 1}</span>
-              <b className="mb-1 mt-2.5 block font-head text-[17px]">{t}</b>
+            <li key={t} className="max-md:grid max-md:grid-cols-[52px_1fr] max-md:items-center max-md:gap-x-4 rounded-[20px] border border-charcoal/10 bg-white p-5 transition hover:-translate-y-[3px] hover:border-orange/60 hover:shadow-[0_24px_40px_-30px_rgba(7,30,68,.4)]">
+              <span className="font-label text-sm text-orange max-md:row-span-2 max-md:grid max-md:h-[52px] max-md:w-[52px] max-md:place-items-center max-md:rounded-full max-md:bg-orange/10 max-md:text-base">0{i + 1}</span>
+              <b className="mb-1 mt-2.5 block font-head text-[17px] max-md:mt-0">{t}</b>
               <p className="text-sm text-charcoal/65">{d}</p>
             </li>
           ))}
