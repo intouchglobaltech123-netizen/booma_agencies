@@ -43,13 +43,13 @@ export default function Home() {
         <div className="absolute inset-0 bg-[#032e60] md:hidden">
           <Photo src="/images/hero-mobile.webp" alt="Cement bags, red clay bricks, steel bars, crushed stone and pipes on concrete plinths" texture="tx-arch-ind" priority className="absolute inset-0 [&_img]:object-[center_70%]" />
         </div>
-        <div aria-hidden className="absolute inset-0 max-md:bg-[linear-gradient(180deg,rgba(7,30,68,.9)_0%,rgba(7,30,68,.6)_38%,transparent_52%,transparent_82%,rgba(7,30,68,.9)_100%)] md:bg-[linear-gradient(90deg,rgba(7,30,68,.96)_0%,rgba(7,30,68,.78)_38%,rgba(7,30,68,.2)_72%,transparent),linear-gradient(0deg,rgba(7,30,68,.7),transparent_35%)]" />
-        <div className="wrap relative z-10 w-full pb-6 pt-28 md:pb-40 md:pt-32">
+        <div aria-hidden className="absolute inset-0 max-md:bg-[linear-gradient(180deg,rgba(7,30,68,.96)_0%,rgba(7,30,68,.9)_42%,rgba(7,30,68,.55)_60%,rgba(7,30,68,.25)_74%,rgba(7,30,68,.92)_100%)] md:bg-[linear-gradient(90deg,rgba(7,30,68,.97)_0%,rgba(7,30,68,.9)_40%,rgba(7,30,68,.45)_70%,rgba(7,30,68,.15)),linear-gradient(0deg,rgba(7,30,68,.85),transparent_40%)]" />
+        <div className="wrap relative z-10 w-full pb-6 pt-28 [text-shadow:0_2px_18px_rgba(7,30,68,.6)] md:pb-40 md:pt-32">
           <p className="label flex items-center gap-3.5 !text-[13px] text-orange"><span aria-hidden className="h-[1.5px] w-10 bg-orange" />Cement · Bricks · Steel · Jallis · Pipes</p>
           <h1 className="my-[18px] max-w-[900px] text-[clamp(2.5rem,6vw,5.25rem)] font-extrabold leading-none tracking-[-.025em]">
             Everything you build with.<br /><span className="text-orange">Under one roof.</span>
           </h1>
-          <p className="mb-8 max-w-[520px] text-lg text-white/85">Skip the supplier hopping. Get every essential material from one place in Pallipalayam, with one clear quote.</p>
+          <p className="mb-8 max-w-[520px] text-lg font-medium text-white">Skip the supplier hopping. Get every essential material from one place in Pallipalayam, with one clear quote.</p>
           <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3">
             <Link href="/contact/" className="btn-primary justify-center rounded-full px-3 py-3.5 sm:px-7 sm:py-4">Contact us <Arrow /></Link>
             <Link href="/products/" className="btn-line-light justify-center rounded-full px-3 py-3.5 sm:px-7 sm:py-4">Explore materials</Link>
