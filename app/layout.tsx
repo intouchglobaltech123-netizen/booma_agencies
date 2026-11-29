@@ -1,17 +1,18 @@
 import type { Metadata } from 'next';
-import { Manrope, DM_Sans, Space_Grotesk } from 'next/font/google';
+import localFont from 'next/font/local';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Loader from '@/components/Loader';
 import { company } from '@/lib/site';
 import './globals.css';
 
-const manrope = Manrope({ subsets: ['latin'], weight: ['500', '600', '700', '800'], variable: '--font-manrope', display: 'swap' });
-const dmsans = DM_Sans({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-dmsans', display: 'swap' });
-const grotesk = Space_Grotesk({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-grotesk', display: 'swap' });
+// Self-hosted (latin, variable weight) so the build never needs to reach Google Fonts.
+const manrope = localFont({ src: './fonts/manrope-latin.woff2', weight: '500 800', variable: '--font-manrope', display: 'swap' });
+const dmsans = localFont({ src: './fonts/dmsans-latin.woff2', weight: '400 500', variable: '--font-dmsans', display: 'swap' });
+const grotesk = localFont({ src: './fonts/spacegrotesk-latin.woff2', weight: '400 500', variable: '--font-grotesk', display: 'swap' });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.boomaagencies.com'), // TODO: replace with the live domain
+  metadataBase: new URL('https://boomaagencies.in'),
   title: { default: 'Booma Agencies | Cement, Bricks, Steel, Jallis & Pipes – Pallipalayam', template: '%s | Booma Agencies' },
   description: `${company.tagline} Cement, bricks, steel, jallis and pipes supplier in Pallipalayam, Namakkal, Tamil Nadu.`,
   openGraph: { type: 'website', siteName: 'Booma Agencies', locale: 'en_IN' },
