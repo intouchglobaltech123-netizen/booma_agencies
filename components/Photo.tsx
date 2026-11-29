@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 
 type Props = {
   src: string; // path under /public, e.g. /images/hero.webp
@@ -8,16 +8,17 @@ type Props = {
   className?: string;
   priority?: boolean;
   caption?: string; // shown on placeholder to tell the client which photo goes here
+  style?: CSSProperties;
 };
 
 /**
  * Lightweight responsive image. Renders the real photo from /public/images when present;
  * if the file is missing, falls back to a material texture with a label naming the shot needed.
  */
-export default function Photo({ src, alt, texture = 'tx-cement', className = '', priority, caption }: Props) {
+export default function Photo({ src, alt, texture = 'tx-cement', className = '', priority, caption, style }: Props) {
   const [missing, setMissing] = useState(false);
   return (
-    <div className={`relative overflow-hidden ${texture} ${className}`}>
+    <div className={`relative overflow-hidden ${texture} ${className}`} style={style}>
       {!missing && (
         // eslint-disable-next-line @next/next/no-img-element
         <img

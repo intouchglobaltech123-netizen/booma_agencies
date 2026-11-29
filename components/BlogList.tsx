@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ChangeEvent } from 'react';
 import Photo from './Photo';
 import type { Post } from '@/lib/posts';
 
@@ -39,7 +39,7 @@ export default function BlogList({ posts }: { posts: Post[] }) {
       <div className="-mt-2 mb-8 flex items-center rounded-full border-[1.5px] border-charcoal/10 bg-white p-[3px] shadow-[0_12px_26px_-20px_rgba(7,30,68,.4)] focus-within:border-orange md:justify-between md:gap-3 md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none">
       <label className="flex h-11 min-w-0 flex-1 items-center gap-2.5 rounded-full bg-white px-3 md:order-2 md:h-[46px] md:w-[340px] md:flex-none md:border-[1.5px] md:border-charcoal/10 md:px-4 md:transition md:focus-within:border-orange md:focus-within:ring-4 md:focus-within:ring-orange/15">
         <svg viewBox="0 0 24 24" className="h-[18px] w-[18px] flex-none fill-none stroke-charcoal/60 stroke-2 [stroke-linecap:round]" aria-hidden><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search articles" aria-label="Search articles" className="w-full border-0 bg-transparent text-[15px] outline-none focus:ring-0" />
+        <input type="search" value={q} onChange={(e: ChangeEvent<HTMLInputElement>) => setQ(e.target.value)} placeholder="Search articles" aria-label="Search articles" className="w-full border-0 bg-transparent text-[15px] outline-none focus:ring-0" />
       </label>
       <div className="relative border-l border-charcoal/10 pl-[3px] md:hidden" ref={ddRef}>
         <button type="button" onClick={() => setOpen(!open)} aria-haspopup="listbox" aria-expanded={open}

@@ -51,7 +51,7 @@ export default function Products() {
               <p className="max-w-md text-[17px] text-white/85">{p.intro}</p>
               <p className="label mt-6 text-[#E2B654] max-sm:hidden">Common applications</p>
               <ul className="mt-2.5 flex flex-wrap gap-2">
-                {p.applications.map((a) => <li key={a} className="rounded-full border border-white/30 bg-white/5 px-3.5 py-1.5 text-sm text-white transition-colors max-sm:inline-flex max-sm:items-center max-sm:gap-1.5 max-sm:border-white/15 max-sm:px-2.5 max-sm:text-xs max-sm:before:h-[5px] max-sm:before:w-[5px] max-sm:before:rounded-full max-sm:before:bg-orange max-sm:before:content-[""] hover:border-orange hover:bg-orange hover:text-carbon">{a}</li>)}
+                {p.applications.map((a) => <li key={a} className="rounded-full border border-white/30 bg-white/5 px-3.5 py-1.5 text-sm text-white transition-colors max-sm:inline-flex max-sm:items-center max-sm:gap-1.5 max-sm:border-white/15 max-sm:px-2.5 max-sm:text-xs max-sm:before:h-[5px] max-sm:before:w-[5px] max-sm:before:rounded-full max-sm:before:bg-orange max-sm:before:content-[''] hover:border-orange hover:bg-orange hover:text-carbon">{a}</li>)}
               </ul>
               <div className="mt-8 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3">
                 <Link href={`/contact/?product=${p.slug}#enquiry`} className="btn-primary justify-center max-sm:rounded-xl">Get a Quote →</Link>
