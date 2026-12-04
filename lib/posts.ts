@@ -42,7 +42,7 @@ export const posts: Post[] = [
       ],
       [
         "Where it works best",
-        "M Sand is used for concrete in footings, slabs, beams and columns, and for block and brick masonry mortar."
+        "M Sand is used for concrete in footings, slabs, beams and columns, and for block masonry mortar."
       ],
       [
         "What to check",
