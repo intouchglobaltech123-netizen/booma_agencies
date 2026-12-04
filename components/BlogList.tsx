@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { useEffect, useRef, useState, type ChangeEvent } from 'react';
+import { useState, type ChangeEvent } from 'react';
 import Photo from './Photo';
 import type { Post } from '@/lib/posts';
 
@@ -22,13 +22,6 @@ const Read = ({ label, size = 'h-8 w-8' }: { label: string; size?: string }) => 
 export default function BlogList({ posts }: { posts: Post[] }) {
   const [cat, setCat] = useState('All');
   const [q, setQ] = useState('');
-  const [open, setOpen] = useState(false);
-  const ddRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const close = (e: MouseEvent) => { if (ddRef.current && !ddRef.current.contains(e.target as Node)) setOpen(false); };
-    document.addEventListener('click', close);
-    return () => document.removeEventListener('click', close);
-  }, []);
   const needle = q.trim().toLowerCase();
   const shown = posts.filter((p) => (cat === 'All' || p.tag === cat) && (!needle || `${p.title} ${p.excerpt} ${p.tag}`.toLowerCase().includes(needle)));
   const lead = undefined as Post | undefined;
@@ -36,37 +29,19 @@ export default function BlogList({ posts }: { posts: Post[] }) {
 
   return (
     <>
-      <div className="-mt-2 mb-8 flex items-center rounded-full border-[1.5px] border-charcoal/10 bg-white p-[3px] shadow-[0_12px_26px_-20px_rgba(7,30,68,.4)] focus-within:border-orange md:justify-between md:gap-3 md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none">
-      <label className="flex h-11 min-w-0 flex-1 items-center gap-2.5 rounded-full bg-white px-3 md:order-2 md:h-[46px] md:w-[340px] md:flex-none md:border-[1.5px] md:border-charcoal/10 md:px-4 md:transition md:focus-within:border-orange md:focus-within:ring-4 md:focus-within:ring-orange/15">
-        <svg viewBox="0 0 24 24" className="h-[18px] w-[18px] flex-none fill-none stroke-charcoal/60 stroke-2 [stroke-linecap:round]" aria-hidden><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
-        <input type="search" value={q} onChange={(e: ChangeEvent<HTMLInputElement>) => setQ(e.target.value)} placeholder="Search articles" aria-label="Search articles" className="w-full border-0 bg-transparent text-[15px] outline-none focus:ring-0" />
-      </label>
-      <div className="relative border-l border-charcoal/10 pl-[3px] md:hidden" ref={ddRef}>
-        <button type="button" onClick={() => setOpen(!open)} aria-haspopup="listbox" aria-expanded={open}
-          className={`flex h-10 items-center gap-2 rounded-full px-3 text-sm font-semibold transition-colors ${open ? 'bg-charcoal text-white [&_path]:stroke-white [&>span]:border-white' : 'bg-charcoal/5'}`}>
-          <svg viewBox="0 0 24 24" className="h-4 w-4 fill-none stroke-charcoal stroke-2 [stroke-linecap:round]" aria-hidden><path d="M4 6h16M7 12h10M10 18h4" /></svg>
-          {cat}
-          <span aria-hidden className={`ml-0.5 h-2 w-2 border-b-2 border-r-2 border-charcoal transition-transform ${open ? '-rotate-[135deg]' : 'rotate-45 -translate-y-0.5'}`} />
-        </button>
-        {open && (
-          <ul role="listbox" className="absolute right-0 top-[calc(100%+8px)] z-20 min-w-[180px] rounded-2xl border border-charcoal/10 bg-white p-1.5 shadow-[0_24px_50px_-20px_rgba(7,30,68,.4)]">
-            {cats.map((c) => (
-              <li key={c} role="option" aria-selected={cat === c} onClick={() => { setCat(c); setOpen(false); }}
-                className={`flex cursor-pointer items-center justify-between rounded-[11px] px-3.5 py-2.5 text-[15px] ${cat === c ? 'bg-charcoal font-semibold text-white' : 'hover:bg-charcoal/5'}`}>
-                {c}{cat === c && <span className="text-orange">✓</span>}
-              </li>
-            ))}
-          </ul>
-        )}
-      </div>
-      <div className="hidden flex-wrap gap-2 md:flex" role="group" aria-label="Filter by category">
-        {cats.map((c) => (
-          <button key={c} type="button" onClick={() => setCat(c)} aria-pressed={cat === c}
-            className={`flex-none rounded-full border px-4 py-2 text-sm font-medium transition-colors ${cat === c ? 'border-charcoal bg-charcoal text-white' : 'border-charcoal/15 hover:border-orange'}`}>
-            {c}
-          </button>
-        ))}
-      </div>
+      <div className="mb-6 md:mb-8 md:flex md:items-center md:justify-between md:gap-3">
+        <label className="flex h-12 items-center gap-2.5 rounded-2xl border-[1.5px] border-charcoal/10 bg-white px-4 shadow-[0_12px_26px_-20px_rgba(7,30,68,.4)] transition focus-within:border-orange focus-within:ring-4 focus-within:ring-orange/15 md:order-2 md:h-[46px] md:w-[340px] md:flex-none md:rounded-full md:shadow-none">
+          <svg viewBox="0 0 24 24" className="h-[18px] w-[18px] flex-none fill-none stroke-charcoal/60 stroke-2 [stroke-linecap:round]" aria-hidden><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
+          <input type="search" value={q} onChange={(e: ChangeEvent<HTMLInputElement>) => setQ(e.target.value)} placeholder="Search articles" aria-label="Search articles" className="w-full border-0 bg-transparent text-[15px] outline-none focus:ring-0" />
+        </label>
+        <div className="-mx-5 mt-3 flex gap-2 overflow-x-auto px-5 pb-1 [scrollbar-width:none] md:mx-0 md:mt-0 md:flex-wrap md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden" role="group" aria-label="Filter by category">
+          {cats.map((c) => (
+            <button key={c} type="button" onClick={() => setCat(c)} aria-pressed={cat === c}
+              className={`flex-none whitespace-nowrap rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${cat === c ? 'border-charcoal bg-charcoal text-white' : 'border-charcoal/15 bg-white hover:border-orange'}`}>
+              {c}
+            </button>
+          ))}
+        </div>
       </div>
 
       {lead && (
@@ -89,18 +64,44 @@ export default function BlogList({ posts }: { posts: Post[] }) {
       )}
 
       {rest.length > 0 && (
-        <ul className="grid grid-cols-2 gap-2.5 md:gap-6">
-          {rest.map((p) => p && (
+        <ul className="grid gap-3 md:grid-cols-2 md:gap-6">
+          {rest.map((p, i) => (
             <li key={p.slug}>
-              <Link href={`/blog/${p.slug}/`} className="group flex h-full flex-col rounded-[22px] border border-charcoal/10 bg-white p-2.5 transition hover:-translate-y-[3px] hover:border-orange/50 hover:shadow-[0_26px_50px_-30px_rgba(7,30,68,.4)]">
+              {/* Phone: first article large, the rest as compact rows */}
+              <Link href={`/blog/${p.slug}/`} className={`group md:hidden ${i === 0 ? 'block overflow-hidden rounded-[22px] bg-white shadow-[0_24px_44px_-30px_rgba(7,30,68,.45)]' : 'grid grid-cols-[96px_1fr] items-center gap-3.5 rounded-[18px] border border-charcoal/10 bg-white p-2.5'}`}>
+                {i === 0 ? (
+                  <>
+                    <div className="relative">
+                      <Photo src={`/images/blog-${p.slug}.webp`} alt={p.title} texture={p.texture} className="aspect-[16/10]" />
+                      <span className="absolute left-3 top-3 rounded-full bg-orange px-3 py-1 font-head text-[11px] font-bold text-charcoal">Latest</span>
+                    </div>
+                    <div className="p-4 pt-3.5">
+                      <Meta tag={p.tag} read={p.read} />
+                      <h3 className="mt-2.5 text-xl font-extrabold leading-snug">{p.title}</h3>
+                      <p className="mt-1.5 line-clamp-2 text-sm text-charcoal/65">{p.excerpt}</p>
+                      <span className="mt-4 flex items-center justify-between border-t border-charcoal/10 pt-3.5"><Read label="Read article" /></span>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <Photo src={`/images/blog-${p.slug}.webp`} alt={p.title} texture={p.texture} className="aspect-square rounded-[12px]" />
+                    <div className="min-w-0 pr-1">
+                      <div className="flex items-center gap-2 text-[11px]"><span className="rounded-full bg-orange/15 px-2 py-0.5 font-semibold text-charcoal">{p.tag}</span><span className="text-charcoal/50">{p.read}</span></div>
+                      <h3 className="mt-1.5 line-clamp-2 text-[15px] font-bold leading-snug">{p.title}</h3>
+                      <span className="mt-1.5 inline-flex items-center gap-1.5 text-xs font-bold text-orange">Read <span aria-hidden>→</span></span>
+                    </div>
+                  </>
+                )}
+              </Link>
+              {/* Laptop card */}
+              <Link href={`/blog/${p.slug}/`} className="group hidden h-full flex-col rounded-[22px] border border-charcoal/10 bg-white p-2.5 transition hover:-translate-y-[3px] hover:border-orange/50 hover:shadow-[0_26px_50px_-30px_rgba(7,30,68,.4)] md:flex">
                 <div className="relative overflow-hidden rounded-[14px]">
                   <Photo src={`/images/blog-${p.slug}.webp`} alt={p.title} texture={p.texture} className="aspect-video" />
-                  <span aria-hidden className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-carbon/20" />
                 </div>
                 <div className="flex flex-1 flex-col px-2.5 pb-2 pt-3.5">
                   <Meta tag={p.tag} read={p.read} />
-                  <h3 className="mb-2 mt-2 line-clamp-2 min-h-[2.6em] text-sm font-bold md:mt-3 md:text-lg leading-snug transition-colors group-hover:text-orange">{p.title}</h3>
-                  <p className="mb-3.5 line-clamp-2 hidden flex-1 text-sm text-charcoal/65 md:block">{p.excerpt}</p>
+                  <h3 className="mb-2 mt-3 line-clamp-2 text-lg font-bold leading-snug transition-colors group-hover:text-orange">{p.title}</h3>
+                  <p className="mb-3.5 line-clamp-2 flex-1 text-sm text-charcoal/65">{p.excerpt}</p>
                   <span className="flex items-center justify-between border-t border-charcoal/10 pt-3.5"><Read label="Read" size="h-7 w-7" /></span>
                 </div>
               </Link>
