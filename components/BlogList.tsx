@@ -78,7 +78,7 @@ export default function BlogList({ posts }: { posts: Post[] }) {
                     <div className="p-4 pt-3.5">
                       <Meta tag={p.tag} read={p.read} />
                       <h3 className="mt-2.5 text-xl font-extrabold leading-snug">{p.title}</h3>
-                      <p className="mt-1.5 line-clamp-2 text-sm text-charcoal/65">{p.excerpt}</p>
+                      <p className="mt-1.5 line-clamp-2 text-sm text-charcoal/65 ![text-align:left]">{p.excerpt}</p>
                       <span className="mt-4 flex items-center justify-between border-t border-charcoal/10 pt-3.5"><Read label="Read article" /></span>
                     </div>
                   </>
