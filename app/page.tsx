@@ -5,8 +5,8 @@ import { applications, products } from '@/lib/site';
 
 // Build stages map each product to where it is used on site (RPC-style stage list)
 const stages = [
-  { n: '01', s: 'Foundation', p: 'Blue Metals · Cement' },
-  { n: '02', s: 'Structure', p: 'Blue Metals · M Sand' },
+  { n: '01', s: 'Foundation', p: 'Aggregate · Cement' },
+  { n: '02', s: 'Structure', p: 'Aggregate · M Sand' },
   { n: '03', s: 'Walls', p: 'M Sand · Cement' },
   { n: '04', s: 'Finishing', p: 'P Sand · Cement' },
 ];
@@ -16,7 +16,7 @@ const stageImg = ['blue-metals', 'm-sand', 'cement', 'p-sand'];
 
 const aboutCards = [
   { t: 'Based in Pallipalayam', d: '9A Chinna Veethi, Namakkal district.' },
-  { t: 'Blue metal specialists', d: 'Blue metals, M sand, P sand and cement.' },
+  { t: 'Blue metal specialists', d: 'P sand, M sand, cement and aggregate.' },
   { t: 'Foundation to finish', d: 'Materials for every stage of a build.' },
   { t: 'Simple enquiries', d: 'One enquiry, one clear quote.' },
 ];
@@ -44,7 +44,7 @@ export default function Home() {
         </div>
         <div aria-hidden className="absolute inset-0 max-md:bg-[linear-gradient(180deg,rgba(7,30,68,.96)_0%,rgba(7,30,68,.9)_42%,rgba(7,30,68,.55)_60%,rgba(7,30,68,.25)_74%,rgba(7,30,68,.92)_100%)] md:bg-[linear-gradient(90deg,rgba(7,30,68,.97)_0%,rgba(7,30,68,.9)_40%,rgba(7,30,68,.45)_70%,rgba(7,30,68,.15)),linear-gradient(0deg,rgba(7,30,68,.85),transparent_40%)]" />
         <div className="wrap relative z-10 w-full pb-6 pt-28 max-md:flex max-md:flex-1 max-md:flex-col [text-shadow:0_2px_18px_rgba(7,30,68,.6)] md:pb-40 md:pt-32">
-          <p className="label flex items-center gap-3.5 whitespace-nowrap !text-[13px] text-orange max-sm:gap-2 max-sm:!text-[10.5px] max-sm:!tracking-[.12em]"><span aria-hidden className="h-[1.5px] w-10 flex-none bg-orange max-sm:w-5" />Blue Metals · M Sand · P Sand · Cement</p>
+          <p className="label flex items-center gap-3.5 whitespace-nowrap !text-[13px] text-orange max-sm:gap-2 max-sm:!text-[10.5px] max-sm:!tracking-[.12em]"><span aria-hidden className="h-[1.5px] w-10 flex-none bg-orange max-sm:w-5" />P Sand · M Sand · Cement · Aggregate</p>
           <h1 className="my-[18px] max-w-[900px] text-[clamp(2.5rem,6vw,5.25rem)] font-extrabold leading-none tracking-[-.025em]">
             Everything you build with.<br /><span className="text-orange">Under one roof.</span>
           </h1>
@@ -103,7 +103,7 @@ export default function Home() {
               <li key={p.slug}>
                 <a href={`/products/#${p.slug}`} className={`group grid grid-cols-[auto_1fr_auto] items-center gap-4 rounded-[20px] border ${p.featured ? 'border-orange/70 bg-orange/[.06] shadow-[0_20px_40px_-30px_rgba(201,152,47,.8)]' : 'border-charcoal/10 bg-white'} py-3.5 pl-6 pr-3.5 transition hover:translate-x-1 hover:border-orange/60 hover:shadow-[0_24px_40px_-30px_rgba(7,30,68,.4)] sm:grid-cols-[60px_1fr_auto] lg:grid-cols-[60px_1fr_1.6fr_150px_auto]`}>
                   <span className="font-label text-lg text-orange">{p.no}</span>
-                  <span className="flex flex-wrap items-center gap-x-3 gap-y-1 font-head text-2xl font-extrabold group-hover:text-orange lg:text-[32px]">{p.name}{p.featured && <span className="rounded-full bg-orange px-2.5 py-1 font-label text-[10px] font-bold uppercase tracking-[.1em] text-charcoal lg:text-xs">Speciality</span>}</span>
+                  <span className="flex flex-wrap items-center gap-x-3 gap-y-1 font-head text-2xl font-extrabold group-hover:text-orange lg:text-[32px]">{p.name}{p.featured && <span className="rounded-full bg-orange px-2.5 py-1 font-label text-[10px] font-bold uppercase tracking-[.1em] text-charcoal lg:text-xs">Blue Metals</span>}</span>
                   <span className="hidden text-charcoal/65 lg:block">{p.line}</span>
                   <Photo src={`/images/${p.slug}-thumb.webp`} alt={p.name} texture={p.texture} className="hidden aspect-[16/10] overflow-hidden rounded-[14px] lg:block" />
                   <span aria-label="View product" className="grid h-[46px] w-[46px] flex-none place-items-center rounded-full border-[1.5px] border-charcoal/15 bg-white transition-colors group-hover:border-orange group-hover:bg-orange"><svg viewBox="0 0 24 24" className="h-[18px] w-[18px] fill-none stroke-charcoal stroke-2 transition-transform duration-300 [stroke-linecap:round] [stroke-linejoin:round] group-hover:rotate-45" aria-hidden><path d="M7 17L17 7M9 7h8v8" /></svg></span>

@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 
 // Four-materials loading screen. Shows once per browser session, for about 1–1.5 seconds.
 const items = [
-  { slug: 'blue-metals', label: 'Blue Metals' },
+  { slug: 'blue-metals', label: 'Aggregate' },
   { slug: 'm-sand', label: 'M Sand' },
   { slug: 'p-sand', label: 'P Sand' },
   { slug: 'cement', label: 'Cement' },

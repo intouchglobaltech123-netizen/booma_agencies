@@ -39,9 +39,9 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    slug: 'blue-metals', no: '01', name: 'Blue Metals', line: 'Our speciality: strength in every stone.',
+    slug: 'blue-metals', no: '01', name: 'Aggregate', line: 'Blue Metals: our speciality.',
     pageTitle: 'Strength in Every Stone',
-    intro: 'Crushed blue granite aggregate for concrete, foundations and roads.',
+    intro: 'Blue metal (crushed blue granite) for concrete, foundations and roads.',
     overview: 'Blue metal is crushed blue granite: hard, angular stone that locks together to give concrete its body and strength. It is our main line, supplied for slabs, foundations, roads and base layers.',
     applications: ['Concrete & RCC work', 'Foundation base layers', 'Road & pavement sub-base', 'Drainage & filling'],
     typesLabel: 'Available sizes', types: [], texture: 'tx-stone', tone: 'charcoal', featured: true,
@@ -51,7 +51,7 @@ export const products: Product[] = [
     pageTitle: 'Made for Concrete',
     intro: 'Manufactured sand for concrete, block work and masonry.',
     overview: 'M Sand is made by crushing hard stone into fine, evenly graded particles. It is used in place of river sand for concrete and masonry work.',
-    applications: ['Concrete mixes', 'RCC slabs & columns', 'Block & brick masonry', 'Foundations'],
+    applications: ['Concrete mixes', 'RCC slabs & columns', 'Block masonry', 'Foundations'],
     typesLabel: 'Available grades', types: [], texture: 'tx-stone', tone: 'warm',
   },
   {

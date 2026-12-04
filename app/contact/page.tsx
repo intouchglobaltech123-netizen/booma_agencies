@@ -5,7 +5,7 @@ import { company } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Request a quote for blue metals, M sand, P sand or cement from Booma Agencies, Pallipalayam, Namakkal.',
+  description: 'Request a quote for P sand, M sand, cement or aggregate from Booma Agencies, Pallipalayam, Namakkal.',
 };
 
 const icons = {

@@ -5,7 +5,7 @@ import { posts } from '@/lib/posts';
 
 export const metadata: Metadata = {
   title: 'Blog',
-  description: 'Guides and updates on blue metals, M sand, P sand and cement from Booma Agencies.',
+  description: 'Guides and updates on P sand, M sand, cement and aggregate from Booma Agencies.',
 };
 
 export default function Blog() {

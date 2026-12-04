@@ -56,7 +56,7 @@ export const posts: Post[] = [
   },
   {
     "slug": "aggregate-sizes",
-    "tag": "Blue Metals",
+    "tag": "Aggregate",
     "read": "3 min read",
     "title": "Blue metal sizes, explained",
     "excerpt": "Why 20 mm, 40 mm and other blue metal sizes each have their place on site.",
