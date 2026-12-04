@@ -19,7 +19,7 @@ export const posts: Post[] = [
       ],
       [
         "Masonry, plastering and flooring",
-        "PPC is widely used for brickwork mortar, plastering and flooring. Its slower setting gives masons more working time and helps reduce shrinkage cracks."
+        "PPC is widely used for masonry mortar, plastering and flooring. Its slower setting gives masons more working time and helps reduce shrinkage cracks."
       ],
       [
         "Storage and freshness",
