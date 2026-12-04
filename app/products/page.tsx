@@ -45,7 +45,7 @@ export default function Products() {
               <span aria-hidden className="relative mt-6 h-[34px] max-sm:hidden w-[62%] rounded-[50%] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,.8)_0%,rgba(201,152,47,.15)_50%,transparent_72%)]" />
             </div>
             <div className="max-sm:px-1.5 max-sm:pb-1.5 max-sm:pt-3.5">
-              {p.featured && <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-orange px-3 py-1.5 font-label text-[11px] font-bold uppercase tracking-[.12em] text-charcoal max-sm:mb-2.5 max-sm:text-[10px]">★ Blue Metals · Our speciality</span>}
+              {p.featured && <span className="mb-4 flex w-fit items-center gap-2 rounded-full bg-orange px-3 py-1.5 font-label text-[11px] font-bold uppercase tracking-[.12em] text-charcoal max-sm:mb-2.5 max-sm:text-[10px]">★ Blue Metals · Our speciality</span>}
               <span className="font-label text-6xl leading-none text-[#E2B654] max-sm:absolute max-sm:left-5 max-sm:top-5 max-sm:z-20 max-sm:rounded-full max-sm:border max-sm:border-orange/50 max-sm:bg-carbon/70 max-sm:px-2.5 max-sm:py-1 max-sm:text-xs max-sm:backdrop-blur">{p.no}</span>
               <h2 className="mb-2.5 mt-2 text-4xl font-extrabold uppercase leading-none max-sm:mb-1 max-sm:mt-0 max-sm:flex max-sm:items-center max-sm:gap-2.5 max-sm:text-[28px] lg:text-5xl">{p.name}<span aria-hidden className="h-[1.5px] flex-1 bg-gradient-to-r from-orange to-transparent sm:hidden" /></h2>
               <p className="mb-2.5 font-head text-lg font-semibold max-sm:text-[14.5px] max-sm:text-[#E2B654]">{p.line}</p>
