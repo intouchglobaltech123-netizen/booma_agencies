@@ -5,7 +5,7 @@ import { products } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Booma Agencies brings cement, bricks, steel, jallis and pipes together in one destination in Pallipalayam, Namakkal.',
+  description: 'Booma Agencies brings blue metals, M sand, P sand and cement together in one destination in Pallipalayam, Namakkal.',
 };
 
 // TODO: founder name, photo (/public/images/founder.webp) and quote.
@@ -37,7 +37,7 @@ export default function About() {
             <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-carbon/60 to-transparent to-45%" />
           </div>
           <figcaption className="absolute bottom-4 left-4 flex items-center gap-2.5 rounded-full bg-white/90 px-3.5 py-1.5 font-head text-[13px] font-semibold backdrop-blur">
-            <span aria-hidden className="h-2 w-2 rounded-full bg-orange shadow-[0_0_0_4px_rgba(201,152,47,.2)]" />Cement · Bricks · Steel · Jallis · Pipes
+            <span aria-hidden className="h-2 w-2 rounded-full bg-orange shadow-[0_0_0_4px_rgba(201,152,47,.2)]" />Blue Metals · M Sand · P Sand · Cement
           </figcaption>
           <div className="absolute right-4 top-4 hidden sm:flex items-center gap-2.5 rounded-[14px] bg-charcoal px-3.5 py-2.5 text-white shadow-[0_20px_40px_-20px_rgba(7,30,68,.8)]">
             <b className="font-head text-[28px] leading-none text-orange">5</b><span className="text-xs leading-tight text-white/80">essential materials<br />under one roof</span>
@@ -68,7 +68,7 @@ export default function About() {
         </ul>
 
         <p className="label mt-16 text-orange">What we supply</p>
-        <ul className="mt-3.5 grid grid-cols-5 gap-1.5 md:gap-3">
+        <ul className="mt-3.5 grid grid-cols-4 gap-1.5 md:gap-3">
           {products.map((p) => (
             <li key={p.slug}>
               <a href={`/products/#${p.slug}`} className="group relative block aspect-[3/4] overflow-hidden rounded-2xl">

@@ -50,7 +50,7 @@ export default function EnquiryForm() {
   return (
     <form onSubmit={onSubmit} noValidate >
       <p className="mb-2.5 text-sm font-semibold text-charcoal/70 max-[700px]:mb-1.5 max-[700px]:text-xs">What do you need?</p>
-      <div role="group" aria-label="Products" className={`mb-5 flex flex-wrap gap-2 rounded-2xl max-[700px]:mb-5 max-[700px]:grid max-[700px]:grid-cols-5 max-[700px]:gap-[5px] ${errors.product ? 'outline outline-[1.5px] outline-offset-4 outline-[#B3261E]' : ''}`}>
+      <div role="group" aria-label="Products" className={`mb-5 flex flex-wrap gap-2 rounded-2xl max-[700px]:mb-5 max-[700px]:grid max-[700px]:grid-cols-4 max-[700px]:gap-[5px] ${errors.product ? 'outline outline-[1.5px] outline-offset-4 outline-[#B3261E]' : ''}`}>
         {products.map((p) => (
           <label key={p.slug} className="relative flex-none max-[700px]:min-w-0">
             <input type="checkbox" name="product" value={p.name} defaultChecked={pre === p.slug} className="peer absolute opacity-0" />

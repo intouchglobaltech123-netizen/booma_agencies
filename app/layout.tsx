@@ -13,8 +13,8 @@ const grotesk = localFont({ src: './fonts/spacegrotesk-latin.woff2', weight: '40
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://boomaagencies.in'),
-  title: { default: 'Booma Agencies | Cement, Bricks, Steel, Jallis & Pipes – Pallipalayam', template: '%s | Booma Agencies' },
-  description: `${company.tagline} Cement, bricks, steel, jallis and pipes supplier in Pallipalayam, Namakkal, Tamil Nadu.`,
+  title: { default: 'Booma Agencies | Blue Metals, M Sand, P Sand & Cement – Pallipalayam', template: '%s | Booma Agencies' },
+  description: `${company.tagline} Blue metals, M sand, P sand and cement supplier in Pallipalayam, Namakkal, Tamil Nadu.`,
   openGraph: { type: 'website', siteName: 'Booma Agencies', locale: 'en_IN' },
 };
 

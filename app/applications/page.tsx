@@ -13,7 +13,7 @@ export default function Applications() {
   return (
     <>
       <PageHero eyebrow="Applications" title={<>Materials for every<br /><span className="text-orange">kind of structure.</span></>}
-        intro="Where cement, bricks, steel, jallis and pipes come together. These are typical applications for our products." />
+        intro="Where blue metals, M sand, P sand and cement come together. These are typical applications for our products." />
 
       {applications.map((a, i) => (
         <section key={a.id} id={a.id} className="scroll-mt-20">

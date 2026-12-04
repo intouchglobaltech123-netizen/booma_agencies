@@ -4,7 +4,7 @@ import { PageHero } from '@/components/ui';
 
 export const metadata: Metadata = {
   title: 'Gallery',
-  description: 'Photographs of cement, bricks, steel, jallis, pipes and stock at Booma Agencies.',
+  description: 'Photographs of blue metals, sand, cement and stock at Booma Agencies.',
 };
 
 export default function Gallery() {

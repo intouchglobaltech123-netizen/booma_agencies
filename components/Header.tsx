@@ -20,7 +20,7 @@ export default function Header() {
     return () => window.removeEventListener('scroll', on);
   }, []);
   // Pages whose top-left area is dark: show the white-text logo there until the user scrolls
-  const darkTop = path === '/' || path === '/products/' || path === '/products' || ['/contact', '/products/steel', '/products/pipes'].some((p) => path.startsWith(p));
+  const darkTop = path === '/' || path === '/products/' || path === '/products' || ['/contact', '/products/blue-metals'].some((p) => path.startsWith(p));
   const onProducts = path === '/products/' || path === '/products';
   const light = (darkTop && !scrolled) || onProducts;
   const pillShadow = 'shadow-[0_14px_30px_-14px_rgba(7,30,68,.6)]';
@@ -50,7 +50,7 @@ export default function Header() {
                 </Link>
                 {item.label === 'Products' && drop && (
                   <div className="absolute left-1/2 top-full w-[560px] -translate-x-1/2 pt-4">
-                    <ul className="grid grid-cols-5 gap-3 rounded-2xl bg-white p-5 shadow-[0_30px_60px_-30px_rgba(7,30,68,.45)]">
+                    <ul className="grid grid-cols-4 gap-3 rounded-2xl bg-white p-5 shadow-[0_30px_60px_-30px_rgba(7,30,68,.45)]">
                       {products.map((p) => (
                         <li key={p.slug}>
                           <a href={`/products/#${p.slug}`} className="group block" onBlur={() => setDrop(false)}>

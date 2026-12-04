@@ -1,13 +1,12 @@
 'use client';
 import { useEffect, useState } from 'react';
 
-// Five-materials loading screen. Shows once per browser session, for about 1–1.5 seconds.
+// Four-materials loading screen. Shows once per browser session, for about 1–1.5 seconds.
 const items = [
+  { slug: 'blue-metals', label: 'Blue Metals' },
+  { slug: 'm-sand', label: 'M Sand' },
+  { slug: 'p-sand', label: 'P Sand' },
   { slug: 'cement', label: 'Cement' },
-  { slug: 'bricks', label: 'Bricks' },
-  { slug: 'steel', label: 'Steel' },
-  { slug: 'jallis', label: 'Jallis' },
-  { slug: 'pipes', label: 'Pipes' },
 ];
 
 export default function Loader() {
@@ -32,7 +31,7 @@ export default function Loader() {
       <div className="flex w-full max-w-[420px] flex-col items-center px-8 text-center">
         <img src="/logo-nav.png" alt="" className="h-14 w-auto sm:h-16" />
         <p className="mt-4 font-head text-xl font-extrabold tracking-[.14em] text-white sm:text-2xl">BOOMA AGENCIES</p>
-        <ul className="mt-8 grid w-full grid-cols-5 gap-2 sm:gap-4">
+        <ul className="mt-8 grid w-full grid-cols-4 gap-2 sm:gap-4">
           {items.map((it, i) => (
             <li key={it.slug} className="flex flex-col items-center gap-2">
               <span className="ld-bob aspect-square w-full max-w-[56px] rounded-full bg-cover bg-center shadow-[0_0_0_2px_#071E44,0_0_0_3.5px_#C9982F,0_10px_18px_-8px_#000]"

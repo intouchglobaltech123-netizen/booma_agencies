@@ -34,48 +34,41 @@ export type Product = {
   types: string[]; // empty until confirmed by the company
   texture: string; // CSS class used for image placeholder
   tone: 'ivory' | 'charcoal' | 'warm';
+  featured?: boolean;
 };
 
 export const products: Product[] = [
   {
-    slug: 'cement', no: '01', name: 'Cement', line: 'The foundation of every great structure.',
+    slug: 'blue-metals', no: '01', name: 'Blue Metals', line: 'Our speciality: strength in every stone.',
+    pageTitle: 'Strength in Every Stone',
+    intro: 'Crushed blue granite aggregate for concrete, foundations and roads.',
+    overview: 'Blue metal is crushed blue granite: hard, angular stone that locks together to give concrete its body and strength. It is our main line, supplied for slabs, foundations, roads and base layers.',
+    applications: ['Concrete & RCC work', 'Foundation base layers', 'Road & pavement sub-base', 'Drainage & filling'],
+    typesLabel: 'Available sizes', types: [], texture: 'tx-stone', tone: 'charcoal', featured: true,
+  },
+  {
+    slug: 'm-sand', no: '02', name: 'M Sand', line: 'Consistent sand for strong concrete.',
+    pageTitle: 'Made for Concrete',
+    intro: 'Manufactured sand for concrete, block work and masonry.',
+    overview: 'M Sand is made by crushing hard stone into fine, evenly graded particles. It is used in place of river sand for concrete and masonry work.',
+    applications: ['Concrete mixes', 'RCC slabs & columns', 'Block & brick masonry', 'Foundations'],
+    typesLabel: 'Available grades', types: [], texture: 'tx-stone', tone: 'warm',
+  },
+  {
+    slug: 'p-sand', no: '03', name: 'P Sand', line: 'Fine sand for a smooth finish.',
+    pageTitle: 'The Smooth Finish',
+    intro: 'Plastering sand for smooth, even wall and ceiling finishes.',
+    overview: 'P Sand is finer, washed sand graded for plastering. It gives walls and ceilings a smooth, even surface.',
+    applications: ['Wall plastering', 'Ceiling plastering', 'Finishing coats', 'Tile bedding'],
+    typesLabel: 'Available grades', types: [], texture: 'tx-cement', tone: 'ivory',
+  },
+  {
+    slug: 'cement', no: '04', name: 'Cement', line: 'The binder behind every structure.',
     pageTitle: 'The Foundation of Strength',
     intro: 'Bagged cement for foundations, structure and finishing work.',
     overview: 'Cement binds every stage of a build together, from footings and columns to plastering and flooring. Booma Agencies supplies cement for residential, commercial and infrastructure requirements.',
     applications: ['Foundations & footings', 'RCC columns, beams & slabs', 'Masonry mortar', 'Plastering & flooring'],
     typesLabel: 'Available cement types', types: [], texture: 'tx-cement', tone: 'ivory',
-  },
-  {
-    slug: 'bricks', no: '02', name: 'Bricks', line: 'Building possibilities, block by block.',
-    pageTitle: 'Building Block by Block',
-    intro: 'Clay bricks for load-bearing walls, partitions and boundary work.',
-    overview: 'Bricks give a structure its form, warmth and durability. We supply bricks suited to walls, partitions, compound walls and a wide range of building needs.',
-    applications: ['Load-bearing walls', 'Partition walls', 'Compound & boundary walls', 'Exposed brick façades'],
-    typesLabel: 'Available brick types', types: [], texture: 'tx-brick', tone: 'warm',
-  },
-  {
-    slug: 'steel', no: '03', name: 'Steel', line: 'Strength at the core of construction.',
-    pageTitle: 'Strength Beyond the Surface',
-    intro: 'Reinforcement bars that carry the load inside every slab and column.',
-    overview: 'Reinforcement steel gives concrete its tensile strength. Booma Agencies supplies TMT reinforcement bars for structural work across project types.',
-    applications: ['Slabs & beams', 'Columns & footings', 'Retaining walls', 'Industrial structures'],
-    typesLabel: 'Available sizes & grades', types: [], texture: 'tx-steel', tone: 'charcoal',
-  },
-  {
-    slug: 'jallis', no: '04', name: 'Jallis', line: 'Essential materials for solid foundations.',
-    pageTitle: 'Strength in Every Particle',
-    intro: 'Crushed stone aggregates for concrete, base layers and roads.',
-    overview: 'Jallis, or crushed stone aggregates, form the body of concrete and the base of roads and floors. The right size grading makes a stronger, more durable mix.',
-    applications: ['Concrete mixes', 'Foundation base layers', 'Road & pavement sub-base', 'Drainage & filling'],
-    typesLabel: 'Available aggregate sizes', types: [], texture: 'tx-stone', tone: 'ivory',
-  },
-  {
-    slug: 'pipes', no: '05', name: 'Pipes', line: 'Connecting every part of your project.',
-    pageTitle: 'Connecting Every Structure',
-    intro: 'Pipes and fittings for water supply, drainage and plumbing.',
-    overview: 'Pipes carry water in and waste out, quietly connecting every part of a building. We supply pipes and fittings for plumbing, drainage and supply lines.',
-    applications: ['Water supply lines', 'Drainage & sewerage', 'Building plumbing', 'Agricultural & borewell lines'],
-    typesLabel: 'Available pipe types & sizes', types: [], texture: 'tx-pipe', tone: 'charcoal',
   },
 ];
 
@@ -83,22 +76,22 @@ export const applications = [
   {
     id: 'residential', name: 'Residential Buildings',
     text: 'Homes, villas and apartments: from the first footing to the final plaster.',
-    products: ['cement', 'bricks', 'steel', 'jallis', 'pipes'], texture: 'tx-arch-res',
+    products: ['blue-metals', 'm-sand', 'p-sand', 'cement'], texture: 'tx-arch-res',
   },
   {
     id: 'commercial', name: 'Commercial Buildings',
     text: 'Shops, offices and complexes that need dependable materials at scale.',
-    products: ['cement', 'steel', 'jallis', 'pipes'], texture: 'tx-arch-com',
+    products: ['blue-metals', 'm-sand', 'cement'], texture: 'tx-arch-com',
   },
   {
     id: 'industrial', name: 'Industrial Construction',
     text: 'Factories, warehouses and sheds built for heavy loads and long service.',
-    products: ['steel', 'cement', 'jallis'], texture: 'tx-arch-ind',
+    products: ['blue-metals', 'cement', 'm-sand'], texture: 'tx-arch-ind',
   },
   {
     id: 'infrastructure', name: 'Infrastructure Development',
     text: 'Roads, culverts, drainage and public works that carry a community.',
-    products: ['jallis', 'cement', 'pipes', 'steel'], texture: 'tx-arch-inf',
+    products: ['blue-metals', 'cement', 'm-sand'], texture: 'tx-arch-inf',
   },
 ];
 

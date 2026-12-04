@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type ChangeEvent } from 'react';
 import Photo from './Photo';
 import type { Post } from '@/lib/posts';
 
-const cats = ['All', 'Cement', 'Bricks', 'Steel', 'Jallis', 'Pipes'];
+const cats = ['All', 'Blue Metals', 'M Sand', 'P Sand', 'Cement'];
 
 const Meta = ({ tag, read }: { tag: string; read: string }) => (
   <div className="flex items-center gap-3">

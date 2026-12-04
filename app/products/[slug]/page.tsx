@@ -19,16 +19,15 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 // Per-category hero palette so each page has its own identity within the brand
 const heroTone: Record<string, string> = {
   cement: 'bg-[#E4E1DB] text-charcoal',
-  bricks: 'bg-[#EADFD2] text-charcoal',
-  steel: 'bg-charcoal text-ivory',
-  jallis: 'bg-ivory text-charcoal',
-  pipes: 'bg-carbon text-ivory',
+  'blue-metals': 'bg-charcoal text-ivory',
+  'm-sand': 'bg-[#EADFD2] text-charcoal',
+  'p-sand': 'bg-ivory text-charcoal',
 };
 
 export default function ProductPage({ params }: { params: { slug: string } }) {
   const p = productBySlug(params.slug);
   if (!p) notFound();
-  const dark = p.slug === 'steel' || p.slug === 'pipes';
+  const dark = p.slug === 'blue-metals';
   const others = products.filter((o) => o.slug !== p.slug);
   const [w1, w2] = p.pageTitle.split(' ').reduce<[string[], string[]]>((acc, w, i, arr) => {
     (i < Math.ceil(arr.length / 2) ? acc[0] : acc[1]).push(w);

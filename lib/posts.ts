@@ -29,44 +29,44 @@ export const posts: Post[] = [
     "texture": "tx-cement"
   },
   {
-    "slug": "tmt-sizes",
-    "tag": "Steel",
-    "read": "5 min read",
-    "title": "Reading TMT bar sizes and grades",
-    "excerpt": "What the numbers on reinforcement bars mean, and how diameters are chosen for slabs, beams and columns.",
+    "slug": "m-sand-guide",
+    "tag": "M Sand",
+    "read": "3 min read",
+    "texture": "tx-stone",
+    "title": "M Sand: what it is and where to use it",
+    "excerpt": "Manufactured sand explained: how it is made, where it works best and what to check before it goes into your mix.",
     "body": [
       [
-        "What the grade means",
-        "TMT bars are marked with a grade such as Fe 415, Fe 500, Fe 500D or Fe 550. The number is the minimum yield strength in N/mm². A 'D' grade has higher ductility, which helps a structure flex rather than snap under sudden loads."
+        "How M Sand is made",
+        "M Sand is produced by crushing hard stone and screening it into fine, evenly graded particles. Because it is made in a plant, the grading is more consistent from load to load."
       ],
       [
-        "Common diameters",
-        "Bars are sold by diameter, typically 8, 10, 12, 16, 20, 25 and 32 mm. Smaller sizes are used for stirrups and slab mesh; larger sizes carry the main load in beams, columns and footings."
+        "Where it works best",
+        "M Sand is used for concrete in footings, slabs, beams and columns, and for block and brick masonry mortar."
       ],
       [
-        "Who decides the size",
-        "Bar size, spacing and grade come from your structural drawings. Never substitute a smaller diameter or a lower grade to save cost without your engineer's approval."
+        "What to check",
+        "Look for a uniform grey colour and evenly sized grains. Rub a handful between your palms: excess fine dust that sticks to your hands should be low."
       ],
       [
-        "Quick checks when buying",
-        "Look for the brand and grade rolled onto the bar, an even rib pattern, and no heavy rust or cracks at the bends. Ask for the test certificate for the batch."
+        "Mixing tips",
+        "Follow the mix design from your engineer. Because M Sand grains are angular, masons may adjust water slightly to get a workable mix."
       ]
-    ],
-    "texture": "tx-steel"
+    ]
   },
   {
     "slug": "aggregate-sizes",
-    "tag": "Jallis",
+    "tag": "Blue Metals",
     "read": "3 min read",
-    "title": "Aggregate sizes, explained",
-    "excerpt": "Why 20 mm, 40 mm and other gradings each have their place on site.",
+    "title": "Blue metal sizes, explained",
+    "excerpt": "Why 20 mm, 40 mm and other blue metal sizes each have their place on site.",
     "body": [
       [
-        "20 mm jalli",
+        "20 mm blue metal",
         "The everyday size for RCC work: slabs, beams, columns and footings. It packs well around reinforcement and gives a strong, workable mix."
       ],
       [
-        "40 mm jalli",
+        "40 mm blue metal",
         "Used where concrete is thick and lightly reinforced, such as PCC beds under footings, mass concrete and road base layers."
       ],
       [
@@ -74,37 +74,37 @@ export const posts: Post[] = [
         "Smaller sizes suit thin sections, precast items, and places where bars are closely spaced."
       ],
       [
-        "What good aggregate looks like",
-        "Angular, hard stones with clean surfaces and little dust. Too much dust or clay weakens the bond with cement, so ask for washed or well-screened material where possible."
+        "What good blue metal looks like",
+        "Hard, angular blue granite stones with clean surfaces and little dust. Too much dust or clay weakens the bond with cement, so ask for well-screened material."
       ]
     ],
     "texture": "tx-stone"
   },
   {
-    "slug": "brick-quality",
-    "tag": "Bricks",
+    "slug": "p-sand-vs-m-sand",
+    "tag": "P Sand",
     "read": "3 min read",
-    "title": "How to check brick quality on site",
-    "excerpt": "Simple checks for size, colour, sound and strength before bricks go into your walls.",
+    "texture": "tx-cement",
+    "title": "P Sand or M Sand: which goes where",
+    "excerpt": "Two sands, two jobs. A simple guide to using P Sand for plastering and M Sand for concrete.",
     "body": [
       [
-        "Size and shape",
-        "Good bricks are uniform in size with straight edges and sharp corners, so mortar joints stay even."
+        "The short answer",
+        "Use M Sand for concrete and masonry, and P Sand for plastering. They are graded differently for their jobs."
       ],
       [
-        "Colour and texture",
-        "Look for an even colour throughout the load. Very pale bricks may be under-burnt; very dark or twisted ones may be over-burnt."
+        "Why P Sand for plaster",
+        "P Sand is finer, so it spreads smoothly and leaves an even surface on walls and ceilings with fewer surface cracks."
       ],
       [
-        "The sound test",
-        "Strike two bricks together. A clear ringing sound usually means a well-burnt brick; a dull thud suggests a weak one."
+        "Why M Sand for concrete",
+        "M Sand's coarser, angular grains bind well with cement and blue metal to make strong concrete."
       ],
       [
-        "Strength and water absorption",
-        "A good brick should not break when dropped flat from about one metre. For absorption, weigh a dry brick, soak it for 24 hours and weigh it again; lower absorption generally means a stronger, more durable brick."
+        "Ordering both",
+        "For most homes you will need both. Tell us your plinth area or stage of work and we will help you plan quantities with your engineer's estimate."
       ]
-    ],
-    "texture": "tx-brick"
+    ]
   }
 ];
 
