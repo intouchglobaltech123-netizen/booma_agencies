@@ -33,14 +33,14 @@ export default function About() {
         <figure className="relative mb-16 mt-10">
           <span aria-hidden className="absolute inset-0 translate-x-2.5 translate-y-2.5 rounded-[22px] border-[1.5px] border-orange/80" />
           <div className="relative overflow-hidden rounded-[20px] shadow-[0_40px_70px_-40px_rgba(7,30,68,.6)]">
-            <Photo src="/images/warehouse.webp" alt="Construction materials stocked at Booma Agencies" texture="tx-warehouse" className="aspect-[16/10] md:aspect-[21/8]" />
+            <Photo src="/images/about-materials.webp" alt="M sand and P sand heaps at Booma Agencies" texture="tx-warehouse" className="aspect-[16/10] md:aspect-[21/8]" />
             <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-carbon/60 to-transparent to-45%" />
           </div>
           <figcaption className="absolute bottom-4 left-4 flex items-center gap-2.5 rounded-full bg-white/90 px-3.5 py-1.5 font-head text-[13px] font-semibold backdrop-blur">
             <span aria-hidden className="h-2 w-2 rounded-full bg-orange shadow-[0_0_0_4px_rgba(201,152,47,.2)]" />P Sand · M Sand · Cement · Aggregate
           </figcaption>
           <div className="absolute right-4 top-4 hidden sm:flex items-center gap-2.5 rounded-[14px] bg-charcoal px-3.5 py-2.5 text-white shadow-[0_20px_40px_-20px_rgba(7,30,68,.8)]">
-            <b className="font-head text-[28px] leading-none text-orange">5</b><span className="text-xs leading-tight text-white/80">essential materials<br />under one roof</span>
+            <b className="font-head text-[28px] leading-none text-orange">4</b><span className="text-xs leading-tight text-white/80">essential materials<br />under one roof</span>
           </div>
         </figure>
       </div>
